@@ -7,7 +7,7 @@ configuration:
   analytics:
     provider: plausible
   locale: en-US
-  baseUrl: korepetycje.github.io/quartz
+  baseUrl: zuza1224.github.io/Korepetycje
   ignorePatterns:
     - private
     - templates
